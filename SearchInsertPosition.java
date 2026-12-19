@@ -40,8 +40,7 @@ public class SearchInsertPosition
                 end = mid-1;
             }
         }
-
-
+        
         return start;
     }
 }
